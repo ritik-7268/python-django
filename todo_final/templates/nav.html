@@ -1,0 +1,16 @@
+<nav>
+    <h2>Todo</h2>
+    <div >
+        {% if request.user.is_authenticated %}
+        <a href="{% url 'home'%}">Home</a>
+        <a href="{% url 'add'%}">Add</a>
+        <a href="{% url 'history'%}">History</a>
+        <a href="{% url 'logout_'%}">Logout</a>
+
+        {%else%}
+        <a href="{% url 'login_'%}">Login</a>
+        <a href="{% url 'register'%}">Register</a>
+        <a href="{% url 'contact'%}">Contact</a>
+        {% endif%}
+    </div>
+</nav>

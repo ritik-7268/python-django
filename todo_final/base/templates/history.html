@@ -1,0 +1,16 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+    <center>
+        <h1>This is a historypage..............</h1>
+        {% for i in data%}
+        <h1>{{i.title}} {{i.dese}}</h1>
+        <a href="{% url 'restore' i.id %}">restore</a>
+        <a href="{% url 'dele_pre' i.id %}">DELETE</a>
+        <a href="{% url 'restore_all'  %}">restore_all</a>
+        <a href="{% url 'dele_all' %}">DELETE_ALL</a>
+        {%endfor%}
+    </center>
+
+{% endblock content %}

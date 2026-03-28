@@ -1,0 +1,22 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+    <center>
+        <h1>This is a add page..............</h1>
+        <form action="" method="post">
+            {% csrf_token%}
+            {{form}}
+            <button type="submit">submit</button>
+        </form>
+        
+        <form action="">
+            <!-- <label for="imageinput">choose img</label><br> -->
+            <!-- <input type="file" name="image" id="imageinput"><br><br> -->
+            <!-- <input type="submit">     -->
+
+        </form>
+        
+    </center>
+
+{% endblock content %}
